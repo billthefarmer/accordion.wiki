@@ -17,6 +17,6 @@ Hold the tablet facing away from you the right way up. Play the buttons, touchin
 
 ### Technical Note
 
-The standard documented android system does not support sending midi messages to the built in midi synthesizer. This app uses the built in sythesizer using undocumented interfaces, which may possibly change with future android releases. This hasn't happened so far, but if it does this app may no longer work correctly.
+The standard documented android system does not support sending midi messages to the built in midi synthesizer. This app uses an undocumented interface to the synthesizer, which may possibly change with future android releases. This hasn't happened so far, but if it does this app may no longer work correctly. Hopefully, if this happens it will get fixed.
 
-The button images are the whitest button on my 70+ year old Hohner Lilliput.
+The button images are one of the buttons on my 70+ year old Hohner Lilliput.
