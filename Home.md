@@ -1,1 +1,22 @@
-Welcome to the accordion wiki!
+Introduction
+============
+
+An android accordion emulator. Emulates a three row diatonic and continental chromatic accordion. There is a choice of midi intruments and keys, including C System and B System.
+
+![](http://github.com/billthefarmer/accordion/wiki/images/Accordion.png)
+&nbsp;
+![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-settings.png)
+
+  * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
+  * Instruments: Standard midi set, defaults to accordion
+  * Choice of fascia images
+
+### Playing
+
+Hold the tablet facing away from you the right way up. Play the buttons, touching the vertical grey bar as the bellows. If you don't know how to play button accordion, see http://info.melodeon.net. The buttons may be reversed using the slide button at the bottom.
+
+### Technical Note
+
+The standard documented android system does not support sending midi messages to the built in midi synthesizer. This app uses the built in sythesizer using undocumented interfaces, which may possibly change with future android releases. This hasn't happened so far, but if it does this app may no longer work correctly.
+
+The button images are the whitest button on my 70+ year old Hohner Lilliput.
