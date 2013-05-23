@@ -5,10 +5,13 @@ An android accordion emulator. Emulates a three row diatonic and continental chr
 
 ![](http://github.com/billthefarmer/accordion/wiki/images/Accordion.png)
 &nbsp;
+![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-25button.png)
+&nbsp;
 ![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-settings.png)
 
   * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
   * Instruments: Standard midi set, defaults to accordion
+  * Layouts: Standard 31 button and two 25 button layouts
   * Choice of fascia images
 
 ### Playing
