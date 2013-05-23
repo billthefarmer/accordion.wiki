@@ -7,6 +7,8 @@ An android accordion emulator. Emulates a three row diatonic and continental chr
 &nbsp;
 ![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-25button.png)
 &nbsp;
+![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-10inch.png)
+&nbsp;
 ![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-settings.png)
 
   * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
