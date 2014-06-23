@@ -2,14 +2,13 @@ Introduction
 ============
 
 An android accordion emulator. Emulates a three row diatonic and continental chromatic accordion. There is a choice of midi intruments and keys, including C System and B System.
-
-![](http://github.com/billthefarmer/accordion/wiki/images/Accordion.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion.png)
 &nbsp;
-![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-25button.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-25button.png)
 &nbsp;
-![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-10inch.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-10inch.png)
 &nbsp;
-![](http://github.com/billthefarmer/accordion/wiki/images/Accordion-settings.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/blob/master/images/Accordion-settings.png)
 
   * Keys: F/Bb/Eb, G/C/F, A/D/G, C#/D/G, B/C/C#, C System, B System
   * Instruments: Standard midi set, defaults to accordion
