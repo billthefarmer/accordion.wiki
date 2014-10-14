@@ -1,7 +1,7 @@
 Introduction
 ============
 
-An android accordion emulator. Emulates a three row diatonic and continental chromatic accordion. There is a choice of midi intruments and keys, including C System and B System.
+An android accordion emulator for tablets. Emulates a three row diatonic and continental chromatic accordion. There is a choice of midi intruments and keys, including C System and B System.
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion.png)
 &nbsp;
