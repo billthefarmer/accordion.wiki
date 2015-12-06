@@ -7,6 +7,8 @@ An android accordion emulator for tablets. Emulates a three row diatonic and con
 &nbsp;
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-25button.png)
 &nbsp;
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-small.png)
+&nbsp;
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-10inch.png)
 &nbsp;
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Accordion-settings.png)
